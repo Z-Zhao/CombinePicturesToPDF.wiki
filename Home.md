@@ -1,1 +1,1 @@
-Welcome to the CombinePicturesToPDF wiki page!  Th
+Welcome to the CombinePicturesToPDF wiki page!
